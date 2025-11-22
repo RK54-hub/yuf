@@ -1,0 +1,36 @@
+.title{
+    font-size:50px;
+    margin-left: 210px;
+   
+}
+.p{
+    margin-top: 100px;
+}
+.appa{
+    margin-left: 220px;
+    margin-top: 50px;
+    font-size: 20px;
+    background-color: lightblue;
+    border-radius: 10px;
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.ml{
+    padding-left: 100px;
+    padding:10px;
+  
+    width: 150px;
+    text-align: center;
+   
+}
+.h{
+    display: flex;
+   justify-content: center;
+   margin-top: 40px;
+}
+img{
+    border-radius: 10px;
+}
